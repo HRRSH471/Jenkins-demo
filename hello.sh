@@ -7,4 +7,3 @@ echo "Installing Updates"
 sudo apt update
 sudo apt install -y nginx
 ngnix -v
-x
